@@ -31,9 +31,9 @@ I won't pretend to be the most experienced person you'll interview. What I can p
 
 If you're deciding whether to interview me, this is the two-minute tour. Every link opens the code or the live product.
 
-[![The Wajib line in 46 seconds: a company's facts are typed into Wajib and corrected, the DocBench results appear as a chart, and a Preflight run ends with three valid invoices](demo/wajib-line.gif)](https://github.com/KiritoH4Z3/KiritoH4Z3/blob/main/demo/wajib-line.mp4)
+![The Wajib line in 46 seconds: a company's facts are typed into Wajib and corrected, the DocBench results appear as a chart, and a Preflight run ends with three valid invoices](demo/wajib-line.gif)
 
-The Wajib line in 46 seconds, with captions and no sound. Click it for the full-quality video.
+The Wajib line in 46 seconds, with captions and no sound. [Download the full-quality video](https://github.com/KiritoH4Z3/KiritoH4Z3/raw/main/demo/wajib-line.mp4) (MP4, 2 MB).
 
 ### The Wajib line
 
