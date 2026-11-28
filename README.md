@@ -6,6 +6,8 @@
 
 United Arab Emirates · Own UAE visa, no sponsorship needed · Available now
 
+**Hiring?** [Start with the two-minute tour](#for-employers).
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-ahazeq.vercel.app-00826A?style=for-the-badge&labelColor=0A0E14)](https://ahazeq.vercel.app)
 [![ZEQLAR](https://img.shields.io/badge/ZEQLAR-zeqlar.com-E8A94E?style=for-the-badge&labelColor=0A0E14)](https://zeqlar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/abdullahmhazeq)
@@ -24,6 +26,32 @@ I started ZEQLAR because businesses around me needed software and I knew how to 
 I also know how much I still have to learn. The quickest way I know to grow is to work beside people who are better than me, so I'm looking for a full-time role in AI engineering, full stack development, or anywhere a client meets the technology. ZEQLAR keeps running alongside, and everything I learn on a team makes it better too.
 
 I won't pretend to be the most experienced person you'll interview. What I can promise is that I'll learn your stack quickly, adapt to whatever the work needs, and work as hard as anyone you've ever hired. Ask anyone I've worked with.
+
+## For employers
+
+If you're deciding whether to interview me, this is the two-minute tour. Every link opens the code or the live product.
+
+### The Wajib line
+
+Wajib (واجب) is Arabic for obligation. A small business in the UAE answers to several authorities at once, each with its own deadlines and its own fines, and from 2027 its invoices must also be issued in a new electronic format. Wajib is my attempt to take that load off an owner's desk. It is three projects, each built on what the last one taught me.
+
+| Project | The question it answers | What I built |
+| --- | --- | --- |
+| **[Wajib](https://github.com/KiritoH4Z3/wajib)** | What does my business owe, and when? | A working prototype of a compliance dashboard. Its rules engine works out every deadline (Corporate Tax, VAT, trade licence, payroll, visas) from a company's basic facts. 7 versioned rules, each citing its source, covered by 23 tests |
+| **[Wajib DocBench](https://github.com/KiritoH4Z3/wajib-docbench)** | Which AI model should read the documents, and can they stay on the business's own machine? | A benchmark of two UAE-built open models on a laptop GPU against Gemini, across 60 synthetic documents in Arabic and English. On English the local model scored 0.98 to Gemini's 1.00. On Arabic no model reached my target, and for the two stronger models most of the misses traced back to OCR |
+| **[Wajib Preflight](https://github.com/KiritoH4Z3/wajib-preflight)** | Will my invoices pass the 2027 e-invoicing format? | LangGraph agents read each invoice and suggest values, tested code decides what gets written, and a person confirms what the page can't settle. Across 97 evaluation cases it wrote no invalid file and no value without a source. It takes digital files only, because DocBench showed me OCR wasn't ready. The AWS stack is written in CDK and tested on emulators so far |
+
+One rule runs through all three: the AI reads and suggests, tested code makes the decision, and a person confirms what code can't check. The numbers in DocBench and Preflight can be reproduced from the repository with one command and no API key.
+
+### Where to look, by role
+
+| If you're hiring for | Open these | What you'll find |
+| --- | --- | --- |
+| AI engineering | [Wajib Preflight](https://github.com/KiritoH4Z3/wajib-preflight), [Wajib DocBench](https://github.com/KiritoH4Z3/wajib-docbench), [Ask Hana](https://github.com/KiritoH4Z3/ask-hana) | Agents that keep a person in the loop, evaluations with published numbers, and a RAG chatbot that cites its sources and declines when its documents are silent |
+| Full stack development | [QuickQuote](https://quickquote-qq.vercel.app), [Wajib](https://github.com/KiritoH4Z3/wajib), [Signal](https://github.com/KiritoH4Z3/signal-ai-parser) | A live product that turns a customer request into a VAT-compliant PDF quote, a dashboard built around a tested rules engine, and a Next.js app with 171 tests |
+| Client-facing work | [msytca.ae](https://msytca.ae), [eventimesports.ae](https://eventimesports.ae), [zeqlar.com](https://zeqlar.com) | Three live sites, two of them for paying clients. The outreach pipeline I sold across the GCC is in the tables further down |
+
+I'm glad to walk through any of these on a call, including the parts that didn't work.
 
 ## The name
 
