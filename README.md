@@ -45,6 +45,7 @@ That starts with my own clients. The market is hard for a lot of small businesse
 | ---: | --- |
 | **4,000+** | automated tests written across 16 projects in 2026 |
 | **5** | sites and apps live in production, two of them for paying clients |
+| **97** | evaluation cases behind Wajib Preflight's published results, with no invalid XML written and no value without a source |
 | **3x** | outreach throughput for a Saudi events client, from an agentic AI pipeline I built and then sold across the GCC |
 | **1,500+** | personalised emails that pipeline sent in its first 30 days |
 | **95%** | IT incidents resolved on first contact, across 100+ cases at Majid Al Futtaim in Saudi Arabia |
@@ -70,6 +71,8 @@ That starts with my own clients. The market is hard for a lot of small businesse
 | --- | --- | --- |
 | **[QuickQuote](https://quickquote-qq.vercel.app)** | Turns a messy customer request into a branded, VAT-compliant PDF quote in about two minutes. The AI reads the request and tested code does every calculation, so the model never touches money | Live, 72 tests in 9 suites |
 | **[Wajib](https://github.com/KiritoH4Z3/wajib)** | UAE compliance command centre. Reads Arabic and English documents, then a rules engine tracks Corporate Tax, VAT, trade licence, WPS and visa deadlines | Private beta |
+| **[Wajib Preflight](https://github.com/KiritoH4Z3/wajib-preflight)** | Checks a UAE business's invoices against the Peppol PINT AE e-invoice format before the 2027 mandate. Built on LangGraph: the model suggests, tested code decides what gets written, and a person confirms what the page can't settle. Runs on a laptop or on AWS through a CDK stack, which is tested on emulators and not deployed yet | Open source, 97 evaluation cases, every safety count at zero |
+| **[Wajib DocBench](https://github.com/KiritoH4Z3/wajib-docbench)** | Benchmark of two UAE-built open models, Falcon-H1 and Jais 2, on a laptop GPU against Gemini, across 60 synthetic UAE business documents in Arabic and English. For the two stronger models, OCR turned out to cause most of the Arabic errors | Open source, reproducible with `make bench` |
 | **ZEQLAR PDF** | Browser-local PDF editor, Arabic first, built so that saving changes only what you edited | In development |
 | **Tadreeb** | Multi-tenant management platform for UAE youth sports academies | In development |
 | **Beyaan** | Customs-declaration prep for UAE freight forwarders | Private prototype |
@@ -101,12 +104,14 @@ That starts with my own clients. The market is hard for a lot of small businesse
 ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge)
 ![Gemini API](https://img.shields.io/badge/Gemini%20API-8368AB?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-C25400?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-AE6106?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-Multi-agent orchestration, tool calling, RAG and memory, prompt engineering, AI evaluation and adversarial testing, model quantization for local and edge deployment.
+Multi-agent orchestration, human-in-the-loop agent workflows, tool calling, RAG and memory, prompt engineering, AI evaluation and adversarial testing, model quantization for local and edge deployment.
 
 **Full stack**
 
