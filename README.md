@@ -31,6 +31,10 @@ I won't pretend to be the most experienced person you'll interview. What I can p
 
 If you're deciding whether to interview me, this is the two-minute tour. Every link opens the code or the live product.
 
+[![The Wajib line in 46 seconds: a company's facts are typed into Wajib and corrected, the DocBench results appear as a chart, and a Preflight run ends with three valid invoices](demo/wajib-line.gif)](https://github.com/KiritoH4Z3/KiritoH4Z3/blob/main/demo/wajib-line.mp4)
+
+The Wajib line in 46 seconds, with captions and no sound. Click it for the full-quality video.
+
 ### The Wajib line
 
 Wajib (واجب) is Arabic for obligation. A small business in the UAE answers to several authorities at once, each with its own deadlines and its own fines, and from 2027 its invoices must also be issued in a new electronic format. Wajib is my attempt to take that load off an owner's desk. It is three projects, each built on what the last one taught me.
