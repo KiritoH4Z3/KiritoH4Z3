@@ -47,7 +47,7 @@ Wajib (واجب) is Arabic for obligation. A small business in the UAE answers t
 
 One rule runs through all three: the AI reads and suggests, tested code makes the decision, and a person confirms what code can't check. The numbers in DocBench can be reproduced from the repository with one command and no API key.
 
-> **A note on Wajib Preflight (30 November 2026):** I've made the Preflight repository private to fix some major bugs. While discussing Preflight in an interview, I realised it has flaws in its design, and I'd rather fix them before anyone uses it for their own project. The repository will be public again once the design changes are made.
+> **A note on Wajib Preflight (30 November 2026):** I've made the Preflight repository private because of major issues with its design. While discussing Preflight in an interview, I realised it was an oversight on my part: to work properly, the project needs far more than the four or five nodes it has now. I'd rather fix that before anyone uses it for their own project. The repository will be public again once the design changes are made.
 
 ### Where to look, by role
 
